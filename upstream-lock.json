@@ -1,0 +1,7 @@
+[
+  {
+    "path": "src/external/plthook",
+    "url": "https://github.com/metacall/plthook.git",
+    "commit": "965caef9a9e5d46729044f0408a38e75cd0227d5"
+  }
+]

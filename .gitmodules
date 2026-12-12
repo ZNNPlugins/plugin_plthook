@@ -1,0 +1,3 @@
+[submodule "src/external/plthook"]
+	path = src/external/plthook
+	url = https://github.com/metacall/plthook.git
