@@ -1,0 +1,19 @@
+{
+  "changelog": "https://raw.githubusercontent.com/ZNNPlugins/plugin_plthook/refs/heads/update/changelog.md",
+  "libUrl": {
+    "arm64-v8a": {
+      "plt": "https://github.com/ZNNPlugins/plugin_plthook/releases/download/v0.1.0/libplt_plthook-arm64-v8a.so"
+    },
+    "armeabi-v7a": {
+      "plt": "https://github.com/ZNNPlugins/plugin_plthook/releases/download/v0.1.0/libplt_plthook-armeabi-v7a.so"
+    },
+    "x86": {
+      "plt": "https://github.com/ZNNPlugins/plugin_plthook/releases/download/v0.1.0/libplt_plthook-x86.so"
+    },
+    "x86_64": {
+      "plt": "https://github.com/ZNNPlugins/plugin_plthook/releases/download/v0.1.0/libplt_plthook-x86_64.so"
+    }
+  },
+  "version": "v0.1.0",
+  "versionCode": 4
+}
